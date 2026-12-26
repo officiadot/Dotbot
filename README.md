@@ -96,7 +96,7 @@ TitanBot offers a complete suite of tools for Discord server management and comm
 
 ### Video Tutorial
 For a detailed step-by-step setup guide, watch our comprehensive video tutorial:
-[**DotBot Setup Tutorial**](https://youtu.be/E4WlUXrJgy4?si=kA7wD3vSKNWtEzCU)
+[**DotBot Setup Tutorial**](https://message.style/e/lSt7bpdw)
 
 ## Docker Deployment (Recommended)
 
